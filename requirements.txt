@@ -1,0 +1,9 @@
+streamlit
+pandas
+plotly
+fpdf2
+google-generativeai
+python-dotenv
+kaleido
+tabulate
+requests

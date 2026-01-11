@@ -1,0 +1,18 @@
+# Ignore environment files
+.env
+*.env
+
+# Ignore system files
+__pycache__/
+*.pyc
+
+# Ignore virtual environment
+.venv/
+venv/
+
+# Ignore IDE files
+.idea/
+.vscode/
+
+# Ignore Streamlit cache
+.streamlit/

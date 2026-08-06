@@ -9,13 +9,6 @@ Built for the case where you have a data file and no idea what's in it yet.
      2. The chat panel mid-conversation
      3. A page of the exported PDF report
      Store them in a docs/ folder and reference as below. -->
-
-![Dashboard](docs/dashboard.png)
-*Auto-generated visualisations and AI insight summary after uploading a CSV.*
-
-![Chat](docs/chat.png)
-*Asking natural-language questions against the uploaded dataset.*
-
 ---
 
 ## Features

@@ -4,12 +4,7 @@
 
 Built for the case where you have a data file and no idea what's in it yet.
 
-<!-- SCREENSHOTS: add 2-3 here. Suggested:
-     1. The dashboard with sales_data.csv loaded (charts visible)
-     2. The chat panel mid-conversation
-     3. A page of the exported PDF report
-     Store them in a docs/ folder and reference as below. -->
----
+--
 
 ## Features
 
